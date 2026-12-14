@@ -1,6 +1,6 @@
 # draft-krausz-verification-state — IETF Internet-Draft
 
-[![Status: -02 posted](https://img.shields.io/badge/status--02_posted-1f6feb)](https://datatracker.ietf.org/doc/draft-krausz-verification-state/)
+[![Status: -04 posted](https://img.shields.io/badge/status--04_posted-1f6feb)](https://datatracker.ietf.org/doc/draft-krausz-verification-state/04/)
 [![Datatracker: I-D Exists](https://img.shields.io/badge/datatracker-I--D_Exists-success)](https://datatracker.ietf.org/doc/draft-krausz-verification-state/)
 [![License: BSD-3-Clause](https://img.shields.io/badge/license-BSD--3--Clause-blue.svg)](./LICENSE)
 
@@ -8,7 +8,7 @@ Public working repository for **`draft-krausz-verification-state`** — an IETF 
 
 ## Status
 
-**Current revision: `-02`, posted 23 September 2026.** Read it on the datatracker: **[datatracker.ietf.org/doc/draft-krausz-verification-state/](https://datatracker.ietf.org/doc/draft-krausz-verification-state/)**.
+**Current revision: `-04`, dated 10 December 2026.** Read it on the datatracker: **[datatracker.ietf.org/doc/draft-krausz-verification-state/04/](https://datatracker.ietf.org/doc/draft-krausz-verification-state/04/)**.
 
 | Milestone | Date | Status |
 |---|---|---|
@@ -17,8 +17,8 @@ Public working repository for **`draft-krausz-verification-state`** — an IETF 
 | -00 manuscript filed to IETF Datatracker | 2026-06-06 | ✅ |
 | -01 published | 2026-06-12 | ✅ |
 | -02 published | 2026-09-23 | ✅ — four-state vocabulary (`verified`/`contradicted`/`indeterminate`/`not_evaluated`), reason-code mechanism (including `instrument_failure`), admissibility gate, evidence pinning |
-
-The full `-02` text is in this repo at [drafts/draft-krausz-verification-state-02.xml](./drafts/draft-krausz-verification-state-02.xml) (source), [.txt](./drafts/draft-krausz-verification-state-02.txt), and [.html](./drafts/draft-krausz-verification-state-02.html) (rendered), along with [drafts/CHANGES-01-to-02.md](./drafts/CHANGES-01-to-02.md) documenting exactly what changed since `-01`. Earlier revisions are on the IETF datatracker; the `-00` manuscript and outline remain in [drafts/](./drafts/).
+| -03 revision dated | 2026-10-01 | ✅ |
+| -04 revision dated | 2026-12-10 | ✅ |
 
 ## What's in the draft
 
@@ -57,15 +57,17 @@ The draft references and aligns with:
 
 ## Reading the draft
 
-**Current public artifact:** the full **`-02`** text, published on the IETF Datatracker at [datatracker.ietf.org/doc/draft-krausz-verification-state/](https://datatracker.ietf.org/doc/draft-krausz-verification-state/), and mirrored in this repo at [drafts/draft-krausz-verification-state-02.xml](./drafts/draft-krausz-verification-state-02.xml) / [.txt](./drafts/draft-krausz-verification-state-02.txt) / [.html](./drafts/draft-krausz-verification-state-02.html). [drafts/CHANGES-01-to-02.md](./drafts/CHANGES-01-to-02.md) documents every change from `-01`.
+**Current public artifact:** the full **`-04`** text, published on the IETF Datatracker at [datatracker.ietf.org/doc/draft-krausz-verification-state/04/](https://datatracker.ietf.org/doc/draft-krausz-verification-state/04/).
 
-Earlier artifacts — the `-00` manuscript and structural outline — remain in [drafts/](./drafts/) for change tracking.
+**Historical artifacts:** the `-03` text is mirrored in this repo at [drafts/draft-krausz-verification-state-03.xml](./drafts/draft-krausz-verification-state-03.xml) / [.txt](./drafts/draft-krausz-verification-state-03.txt) / [.html](./drafts/draft-krausz-verification-state-03.html), and the `-02` text at [drafts/draft-krausz-verification-state-02.xml](./drafts/draft-krausz-verification-state-02.xml) / [.txt](./drafts/draft-krausz-verification-state-02.txt) / [.html](./drafts/draft-krausz-verification-state-02.html); [drafts/CHANGES-01-to-02.md](./drafts/CHANGES-01-to-02.md) documents every change from `-01` to `-02`. The `-00` manuscript and structural outline also remain in [drafts/](./drafts/) for change tracking.
 
 ## Reviewers welcome
 
-If you've shipped a verifier, a receipt format, or a pre-action gate primitive in any agent infrastructure stack — your read on `-02` is genuinely valuable. Open an issue or email joe@tanilo.io.
+If you've shipped a verifier, a receipt format, or a pre-action gate primitive in any agent infrastructure stack — your read on `-04` is genuinely valuable. Open an issue or email joe@tanilo.io.
 
-The draft is positioned to be a **community technical document**, not a single-vendor proposal. Co-authoring future revisions is open to operators with shipped, independent implementations — `-02`'s Open Issues section names where that stands today, including the from-text cold reconstruction of the evidence-pinning rules currently in progress.
+The draft is positioned to be a **community technical document**. Co-authoring future revisions is open to operators with shipped, independent implementations.
+
+For technical questions where additional review or implementation experience would be especially useful, see Section 10 (Open Issues) of `-04`.
 
 ## License
 
